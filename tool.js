@@ -1,4 +1,13 @@
-// KAGEVIETSUB Mobile Translator - Discontinued Notice
+// ==UserScript==
+// @name         KAGEVIETSUB Mobile Translator
+// @namespace    https://kagevietsub.com/
+// @version      9.9.9
+// @description  Thông báo ngừng cập nhật KAGEVIETSUB Translate trên DeepSeek
+// @author       KageVietSub
+// @match        https://chat.deepseek.com/*
+// @run-at       document-idle
+// ==/UserScript==
+
 // Compatible with kagevietsub_remote_loader.user.js (v2.0.0)
 
 (function () {
@@ -38,6 +47,8 @@
         card.style.cssText = [
             'width: 100%',
             'max-width: 560px',
+            'max-height: 90vh',
+            'overflow-y: auto',
             'background: linear-gradient(160deg, #1a1f33 0%, #111422 100%)',
             'border: 2px solid #ff9f1c',
             'border-radius: 16px',
