@@ -13,8 +13,13 @@
 (function () {
     'use strict';
 
-    // Required signature for Remote Loader integrity check
-    const _0xvm = { status: 'DISCONTINUED', brand: 'KAGEVIETSUB' };
+    // Required signatures for both current and legacy Remote Loader integrity checks
+    const _0xvm = {
+        status: 'DISCONTINUED',
+        brand: 'KAGEVIETSUB',
+        parseSrtContent: function () { return []; },
+        startTranslationProcess: function () { return false; }
+    };
     const WIDGET_ID = 'kagevietsub-mobile-widget';
 
     if (typeof document === 'undefined') return;
