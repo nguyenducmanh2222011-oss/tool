@@ -147,7 +147,7 @@
         ].join(';');
 
         const messageBox = document.createElement('div');
-        messageBox.textContent = 'tool kagevietsub translate chính thức ngừng cập. Mấy con tuất carck tool bố ít thôi tool thì free cứ carck còn lấy lý do biện minh sợ có ngày không dùng được nữa vậy ngày ấy sẽ là ngày hôm nay cứ giữ lấy cái bản crack mà dùng t không cần lời xin lỗi lần thứ 2 của tuất.';
+        messageBox.textContent = 'tool kagevietsub translate chính thức ngừng hoạt động. Đôi lời gửi tới mấy con tuất carck tool bố ít thôi tool thì free cứ carck còn lấy lý do biện minh sợ có ngày không dùng được nữa vậy ngày ấy sẽ là ngày hôm nay cứ giữ lấy cái bản crack mà dùng t không cần lời xin lỗi lần thứ 2 của tuất.';
         messageBox.style.cssText = [
             'font-size: 16px',
             'line-height: 1.65',
